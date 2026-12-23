@@ -1,8 +1,8 @@
-# OrchestrAI
+# FlowState
 
 **Describe a process in plain English. Let the agent build, execute, verify, and manage it.**
 
-OrchestrAI is a Universal Workflow Agent platform. It converts natural language descriptions into executable, observable workflows with verification, retries, branching, and human approval gates.
+FlowState is a Universal Workflow Agent platform. It converts natural language descriptions into executable, observable workflows with verification, retries, branching, and human approval gates.
 
 ## Architecture
 
